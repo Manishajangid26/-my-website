@@ -95,7 +95,7 @@ a {
 
 a:hover {
 	text-decoration: none;
-	outline: 0;
+	outline: 2px;
 }
 
 a:focus {
@@ -2598,7 +2598,7 @@ header.main-header .header-sticky.active .navbar {
 /************************************/
 
 .page-service-single {
-	padding: 100px 0;
+	padding: 60px 0;
 }
 
 .service-sidebar {
@@ -2778,6 +2778,7 @@ header.main-header .header-sticky.active .navbar {
 	width: 100%;
 	aspect-ratio: 1 / 0.55;
 	object-fit: cover;
+	height: 450px;
 }
 
 .service-entry {
